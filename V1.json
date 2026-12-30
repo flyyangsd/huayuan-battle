@@ -1,0 +1,1884 @@
+[
+  {
+    "levels": {
+      "0": {
+        "key": "hy-arc-lamp",
+        "tris": 2564,
+        "bytes": 25157,
+        "sha": "df3351d0f300d229652b7cb4e3dbf6c679465532033633ce16023748a05cf59f"
+      },
+      "1": {
+        "key": "hy-arc-lamp-l1",
+        "tris": 1332,
+        "bytes": 14433,
+        "sha": "4c98422eca87d98dabd17d37376166a11cd4bff03175b465b6962d777f3774a2"
+      },
+      "2": {
+        "key": "hy-arc-lamp-l2",
+        "tris": 487,
+        "bytes": 6398,
+        "sha": "3c531d0cead3a60c9d00f8201e8806a744bad4eadb0bd91d6d23ebf2b8993c83"
+      }
+    },
+    "id": "hy-arc-lamp",
+    "title": "弧臂道路灯与检修盖",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "0c767c1d58ee8246.webp",
+      "50956d52dc25dbe1.ktx2"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "tools/models/municipal.mjs"
+    ],
+    "sha": "99f9aa6d6bca1a2fb7c1bc8a6edf1e401002ea7444427a7af99cf9a3128a6d87",
+    "size": [
+      0.442,
+      8.587,
+      2.478
+    ],
+    "sourceTris": 2564,
+    "tris": 2564,
+    "bytes": 25157,
+    "derivedHash": "df3351d0f300d229652b7cb4e3dbf6c679465532033633ce16023748a05cf59f",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-bamboo-steamer",
+        "tris": 21112,
+        "bytes": 316757,
+        "sha": "bb21b3f7fc932e902c1c8f108dcdd401f703c75d82dba953f4a574149bbc3f30"
+      },
+      "1": {
+        "key": "hy-bamboo-steamer-l1",
+        "tris": 10978,
+        "bytes": 191840,
+        "sha": "7a4cdde355e8ad7616e2371ee74456c7a3421137d369339120c46a15edd5c7c4"
+      },
+      "2": {
+        "key": "hy-bamboo-steamer-l2",
+        "tris": 4010,
+        "bytes": 98508,
+        "sha": "d903b475caf6de0b120ec55848923a854f9038da18d94d92b832b882a318ff4f"
+      }
+    },
+    "id": "hy-bamboo-steamer",
+    "title": "早点摊竹蒸笼",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "b447ca9ceecdcadc.webp",
+      "0ca8c870d5a34c88.webp"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "ad3e4e9bb9289519988fdca8e9c74aa6764449256b20d74a54cc79ee4ca2eaa6",
+    "size": [
+      0.3399,
+      0.3557,
+      0.3399
+    ],
+    "sourceTris": 21112,
+    "tris": 21112,
+    "bytes": 316757,
+    "derivedHash": "bb21b3f7fc932e902c1c8f108dcdd401f703c75d82dba953f4a574149bbc3f30",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-cleat",
+        "tris": 7472,
+        "bytes": 90794,
+        "sha": "ff2838fc3d1d2396cfe7ba2bb4b25cea9831c20f36582101b1824e5ff8888711"
+      },
+      "1": {
+        "key": "hy-cleat-l1",
+        "tris": 3884,
+        "bytes": 52543,
+        "sha": "c1c890cc1e36beed629845a89a4608d54598b1b42069cb74c8ab42a7fca1be3b"
+      },
+      "2": {
+        "key": "hy-cleat-l2",
+        "tris": 1418,
+        "bytes": 25448,
+        "sha": "8a27d729285b7eb4c6c50afa357932d84c081abae262c6aa3c8b56e39074b311"
+      }
+    },
+    "id": "hy-cleat",
+    "title": "双角系缆桩",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "dc702e9d3c7c54d0.ktx2",
+      "a55bd14eedc2150d.webp"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "d9909e6eab58a301414b20cff0cd6db3488a6caccc2ba6a8d3455c2cc61628b8",
+    "size": [
+      0.878,
+      0.663,
+      0.2869
+    ],
+    "sourceTris": 7472,
+    "tris": 7472,
+    "bytes": 90794,
+    "derivedHash": "ff2838fc3d1d2396cfe7ba2bb4b25cea9831c20f36582101b1824e5ff8888711",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-electric-pole",
+        "tris": 15644,
+        "bytes": 238885,
+        "sha": "57524fb108a43417951154e807c0e3e1d47655b3167bb7270227fad792f1cde6"
+      },
+      "1": {
+        "key": "hy-electric-pole-l1",
+        "tris": 8134,
+        "bytes": 143604,
+        "sha": "7e5468d811ec19aa325052fdd65262c207dbf25df36faf9b642d927650db9b57"
+      },
+      "2": {
+        "key": "hy-electric-pole-l2",
+        "tris": 2972,
+        "bytes": 68865,
+        "sha": "922d806f2567a7b0037b8b680733a69f5aceff61eb94a5dcc6b2fffb016b3e18"
+      }
+    },
+    "id": "hy-electric-pole",
+    "title": "横担瓷瓶电线杆",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "e36b0aa61ebd5b01.webp",
+      "2b457146982f7897.webp"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "0c7e2710a09f3426696f82be5f5e1a91be00397063a0728319752bb1e2520d57",
+    "size": [
+      2.184,
+      5,
+      0.434
+    ],
+    "sourceTris": 15644,
+    "tris": 15644,
+    "bytes": 238885,
+    "derivedHash": "57524fb108a43417951154e807c0e3e1d47655b3167bb7270227fad792f1cde6",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-fruit-tray",
+        "tris": 7044,
+        "bytes": 81355,
+        "sha": "b4e043b68f7b66267d20303c943bb62c638e7657d169a6b3d5f2bcac42b328fe"
+      },
+      "1": {
+        "key": "hy-fruit-tray-l1",
+        "tris": 3662,
+        "bytes": 46313,
+        "sha": "323089d8d4d40e139d7e26e3374d39881bfb84400ce96d1d7789ff5d22716c6c"
+      },
+      "2": {
+        "key": "hy-fruit-tray-l2",
+        "tris": 1337,
+        "bytes": 18978,
+        "sha": "0ab22015b5e6751725b455f636843f7175161dcbab06a546e70aa09c532532b2"
+      }
+    },
+    "id": "hy-fruit-tray",
+    "title": "通风木条苹果货盘",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [
+      "6d21f5e16a8546fb.webp",
+      "827d05ecffcff632.webp",
+      "93378c4f3f409225.webp",
+      "6bdc6ae86e037b0f.ktx2",
+      "f28f3baff5a70116.ktx2"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "tools/models/municipal.mjs"
+    ],
+    "sha": "66c7102f75e9420c6c55ae43e19747f17a9296041e4a28cad6ea19d3f5aaa444",
+    "size": [
+      0.879,
+      0.2178,
+      1.099
+    ],
+    "sourceTris": 7044,
+    "tris": 7044,
+    "bytes": 81355,
+    "derivedHash": "b4e043b68f7b66267d20303c943bb62c638e7657d169a6b3d5f2bcac42b328fe",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-grate",
+        "tris": 5476,
+        "bytes": 82793,
+        "sha": "84d4bdf7a71294ddb4513607a9fb7c0676d6e5b11ecb4e0d464c5800d128bc50"
+      },
+      "1": {
+        "key": "hy-grate-l1",
+        "tris": 2846,
+        "bytes": 48513,
+        "sha": "0469d95ad47e26068bc173e39cfbc5543ed4d3d2873b56df46dad40da780b218"
+      },
+      "2": {
+        "key": "hy-grate-l2",
+        "tris": 1040,
+        "bytes": 24702,
+        "sha": "4a28e4936a2bfb4bbd302a7ca574d55bfa8ddd17ad1daa192a724fb879d3a6ff"
+      }
+    },
+    "id": "hy-grate",
+    "title": "雨水口铸铁篦子",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "dc702e9d3c7c54d0.ktx2",
+      "a55bd14eedc2150d.webp"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "50ee70050a6c3fe7462fda6deeb49a9a62f8e1062f0a58df1d6347974abad164",
+    "size": [
+      0.724,
+      0.0505,
+      0.456
+    ],
+    "sourceTris": 5476,
+    "tris": 5476,
+    "bytes": 82793,
+    "derivedHash": "84d4bdf7a71294ddb4513607a9fb7c0676d6e5b11ecb4e0d464c5800d128bc50",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-grinder",
+        "tris": 3544,
+        "bytes": 54514,
+        "sha": "73820fc54c7b87ec8b680245054fc5069407dbe0295867a236295e976ea01c6d"
+      },
+      "1": {
+        "key": "hy-grinder-l1",
+        "tris": 1842,
+        "bytes": 35136,
+        "sha": "d2174f2ec8c2f3c3c86af5470a1f12d1665c4f4919574a417be52968631ae574"
+      },
+      "2": {
+        "key": "hy-grinder-l2",
+        "tris": 790,
+        "bytes": 19236,
+        "sha": "8190a3798823965a355e623335885febb869c2079871809c687e751cef0f3ae2"
+      }
+    },
+    "id": "hy-grinder",
+    "title": "摊档手摇绞肉机",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "dc702e9d3c7c54d0.ktx2",
+      "a55bd14eedc2150d.webp"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "705ed55c4637b1b7b57ed2fadc1fce8aefcd65d3486602bae722c5aaff12428c",
+    "size": [
+      0.342,
+      0.307,
+      0.194
+    ],
+    "sourceTris": 3544,
+    "tris": 3544,
+    "bytes": 54514,
+    "derivedHash": "73820fc54c7b87ec8b680245054fc5069407dbe0295867a236295e976ea01c6d",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-railway",
+        "tris": 10080,
+        "bytes": 153219,
+        "sha": "b0f5a2a18bed3cb18734b17fb3c75ff3187362d42f23631b9b5a2f636acddef1"
+      },
+      "1": {
+        "key": "hy-railway-l1",
+        "tris": 5240,
+        "bytes": 96223,
+        "sha": "601a663949990903c3339515f956836e76368d30b3a5fdc6d1eb463acfea29e2"
+      },
+      "2": {
+        "key": "hy-railway-l2",
+        "tris": 1914,
+        "bytes": 48651,
+        "sha": "b2ad632e56270ee2662e9890083bde0ad48f52fe59c69723e7c81801a280263c"
+      }
+    },
+    "id": "hy-railway",
+    "title": "混凝土枕扣件轨排",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "a73ee305af1b06cb.ktx2",
+      "246d15c978fa8dc2.ktx2"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "29285cf3b92fc9cc08107d52bc6b3f88c6961d99641ff1bc67fa964edd707b15",
+    "size": [
+      2.5,
+      0.3705,
+      2.55
+    ],
+    "sourceTris": 10080,
+    "tris": 10080,
+    "bytes": 153219,
+    "derivedHash": "b0f5a2a18bed3cb18734b17fb3c75ff3187362d42f23631b9b5a2f636acddef1",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-scale",
+        "tris": 10216,
+        "bytes": 140161,
+        "sha": "978bb522add760180c27e9ebb489517fc11444a7cff4fce8023986ae827f4f77"
+      },
+      "1": {
+        "key": "hy-scale-l1",
+        "tris": 5312,
+        "bytes": 90479,
+        "sha": "c0a4ea27b1366cdd3beb0add8f8e8d4e28dce4c1284fedc390ae5176259b5d01"
+      },
+      "2": {
+        "key": "hy-scale-l2",
+        "tris": 1940,
+        "bytes": 47010,
+        "sha": "e4e139843f53be90c1358d06c7e2ae443b4ad78b82b67799ccae7c913a4f8c83"
+      }
+    },
+    "id": "hy-scale",
+    "title": "菜市机械度盘秤",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "a73ee305af1b06cb.ktx2",
+      "246d15c978fa8dc2.ktx2"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "8ff9dc733da185c6e6fae3b3877ba811ad05a8804a791e2b303c75971e350a75",
+    "size": [
+      0.415,
+      0.421,
+      0.415
+    ],
+    "sourceTris": 10216,
+    "tris": 10216,
+    "bytes": 140161,
+    "derivedHash": "978bb522add760180c27e9ebb489517fc11444a7cff4fce8023986ae827f4f77",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-signal",
+        "tris": 34820,
+        "bytes": 465261,
+        "sha": "d5036c3b2a63817d5c3d3973b5807397715b24d18101b675cdadbac4f5666881"
+      },
+      "1": {
+        "key": "hy-signal-l1",
+        "tris": 18105,
+        "bytes": 281566,
+        "sha": "1bd917b1e1f7357d9d49ee61234199f868e1978f2e1c39fa04a91293d75cfac0"
+      },
+      "2": {
+        "key": "hy-signal-l2",
+        "tris": 6615,
+        "bytes": 126414,
+        "sha": "cea209da5066a9eb6707418a5a070f8b7c33466e36cd3e7954f52279876705d8"
+      }
+    },
+    "id": "hy-signal",
+    "title": "铁路三显示信号机",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "0c767c1d58ee8246.webp",
+      "50956d52dc25dbe1.ktx2"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "836010c048dfdd07277fdb87b29907bded4b7ef65caab3206021be19c1e72e89",
+    "size": [
+      0.51,
+      3.717,
+      0.715
+    ],
+    "sourceTris": 34820,
+    "tris": 34820,
+    "bytes": 465261,
+    "derivedHash": "d5036c3b2a63817d5c3d3973b5807397715b24d18101b675cdadbac4f5666881",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-squat-pan",
+        "tris": 4724,
+        "bytes": 43506,
+        "sha": "fd3888358cc6b9b941e99ff9cb1248f231d83a6e8cd3656aab2b7958a62c278a"
+      },
+      "1": {
+        "key": "hy-squat-pan-l1",
+        "tris": 2456,
+        "bytes": 24088,
+        "sha": "042bf099b42a8b89a35138f28af1525ee3a4f993d648aa4f39fff35d7404160e"
+      },
+      "2": {
+        "key": "hy-squat-pan-l2",
+        "tris": 896,
+        "bytes": 10738,
+        "sha": "6007915a73634be6a00c9d1f64a1f38b06598ebe27dbe9bb7e2837eeea088410"
+      }
+    },
+    "id": "hy-squat-pan",
+    "title": "防滑陶瓷蹲便器与冲水箱",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [
+      "2c47d6cd2a248f27.ktx2",
+      "5f2d5f6b621fa815.webp",
+      "aee520cf7467cc0d.webp",
+      "ec9e4a687f2b6b00.webp",
+      "9edff762d37abc42.webp"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "tools/models/municipal.mjs"
+    ],
+    "sha": "5ef254658960bf681abe3b2b85a32156a98e5fb8f7b99e66f8da28751ac4e6de",
+    "size": [
+      0.588,
+      1.7965,
+      1.3445
+    ],
+    "sourceTris": 4724,
+    "tris": 4724,
+    "bytes": 43506,
+    "derivedHash": "fd3888358cc6b9b941e99ff9cb1248f231d83a6e8cd3656aab2b7958a62c278a",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-stove",
+        "tris": 6592,
+        "bytes": 78628,
+        "sha": "e37c3c8dfc7f408401799972a64f7cbccb4fe8336b0cc8921d3f73d54cecaedf"
+      },
+      "1": {
+        "key": "hy-stove-l1",
+        "tris": 3426,
+        "bytes": 48377,
+        "sha": "05ba87dff46965ea2e5db7436f84423421e4cd917306f0fd542f7ae7a6583b3a"
+      },
+      "2": {
+        "key": "hy-stove-l2",
+        "tris": 1252,
+        "bytes": 23473,
+        "sha": "a95b4e3f506409878f7c058670a49bf6580fd3ac537e5bff0939298df3a34ddd"
+      }
+    },
+    "id": "hy-stove",
+    "title": "蜂窝煤炉",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "dc702e9d3c7c54d0.ktx2",
+      "a55bd14eedc2150d.webp"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "99b7f972d750b9913e4681b7e76bbdc6fe59d21f62914da3b6632bec106276f4",
+    "size": [
+      0.341,
+      0.29,
+      0.346
+    ],
+    "sourceTris": 6592,
+    "tris": 6592,
+    "bytes": 78628,
+    "derivedHash": "e37c3c8dfc7f408401799972a64f7cbccb4fe8336b0cc8921d3f73d54cecaedf",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-tap",
+        "tris": 5584,
+        "bytes": 69814,
+        "sha": "fd963bcdaf02f732cc0b483309de897660d0fb50b1eede9ebfb1182328f2c8ee"
+      },
+      "1": {
+        "key": "hy-tap-l1",
+        "tris": 2902,
+        "bytes": 40715,
+        "sha": "a228c6ab63330ecc78360372b1034cc52999af6f1bf27bcb0c74e255be2c586c"
+      },
+      "2": {
+        "key": "hy-tap-l2",
+        "tris": 1060,
+        "bytes": 19213,
+        "sha": "71b3d7732a6afd7b3fa3a2678101e08c524f41ea4fbc7f1bbbc2474ba00a8502"
+      }
+    },
+    "id": "hy-tap",
+    "title": "十字柄水龙头",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "ec9e4a687f2b6b00.webp",
+      "9edff762d37abc42.webp"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "baf0129f8ed810e05f6f9f5b2dbef14e798d6cd7b2c539e45a6e864ebec0a95e",
+    "size": [
+      0.2176,
+      0.256,
+      0.1653
+    ],
+    "sourceTris": 5584,
+    "tris": 5584,
+    "bytes": 69814,
+    "derivedHash": "fd963bcdaf02f732cc0b483309de897660d0fb50b1eede9ebfb1182328f2c8ee",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-trough",
+        "tris": 5916,
+        "bytes": 52373,
+        "sha": "56854bf08c621bde949e3f248b6c84c8b3dcb0c9e7b69b3343df81ac0990b119"
+      },
+      "1": {
+        "key": "hy-trough-l1",
+        "tris": 3076,
+        "bytes": 30136,
+        "sha": "9e4f217c928ea85679166f02bc082b14738cf74d639552c002ff4b4f41ae5b0b"
+      },
+      "2": {
+        "key": "hy-trough-l2",
+        "tris": 1122,
+        "bytes": 13419,
+        "sha": "5ec523908bd09e1c53b0b6d8e399fd6c8106904820fb6db0c27eb1bdc6a5d3dd"
+      }
+    },
+    "id": "hy-trough",
+    "title": "三位搪瓷洗手槽与存水弯",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [
+      "9355d11f55f129a1.ktx2",
+      "0d9c7a60f0478642.webp",
+      "2f4df18acba1b875.webp",
+      "ec9e4a687f2b6b00.webp",
+      "9edff762d37abc42.webp"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "tools/models/municipal.mjs"
+    ],
+    "sha": "48cdf94b60a328dd0604747a50bea8e706f6b6f280f652996bd6bb8893657d38",
+    "size": [
+      3.27,
+      0.824,
+      0.642
+    ],
+    "sourceTris": 5916,
+    "tris": 5916,
+    "bytes": 52373,
+    "derivedHash": "56854bf08c621bde949e3f248b6c84c8b3dcb0c9e7b69b3343df81ac0990b119",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "hy-winch",
+        "tris": 13172,
+        "bytes": 178800,
+        "sha": "6896298b9ee5ddd4e2618f83a805e27e3d1dbd59b533d660b0d792295f697126"
+      },
+      "1": {
+        "key": "hy-winch-l1",
+        "tris": 6848,
+        "bytes": 108964,
+        "sha": "426620405026770adbb0724eb484a99c69128b5880a1d628dd5ae84f751aaa73"
+      },
+      "2": {
+        "key": "hy-winch-l2",
+        "tris": 2502,
+        "bytes": 48671,
+        "sha": "369139798a70d6d05b527432916fedaec1fd71f3e6a4868789f5d660613ff651"
+      }
+    },
+    "id": "hy-winch",
+    "title": "码头手摇绞盘",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "0c767c1d58ee8246.webp",
+      "50956d52dc25dbe1.ktx2"
+    ],
+    "license": "项目原创 · 项目内使用",
+    "sources": [
+      "花园镇 · Blender 5.1 / BMesh"
+    ],
+    "sha": "497ad1b9a4f44a31e5e9a6d3ca65cfe1569a62e2fa4f5960ab642e8987acf58a",
+    "size": [
+      0.679,
+      0.602,
+      0.182
+    ],
+    "sourceTris": 13172,
+    "tris": 13172,
+    "bytes": 178800,
+    "derivedHash": "6896298b9ee5ddd4e2618f83a805e27e3d1dbd59b533d660b0d792295f697126",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-arbor",
+        "tris": 12080,
+        "bytes": 220075,
+        "sha": "23ae13095e387f65ee100aeba7d80f9946b1e80f1ec64228d46e8bd59e5d5f44"
+      }
+    },
+    "id": "old-arbor",
+    "title": "北园长廊",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 4,
+    "textures": [
+      "c62065a8a95d1851.webp"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/north-garden.js"
+    ],
+    "sha": "5306b7b61b46420501ff6fb4fc12cce3665128adba14d92e2de0b5e5828034d9",
+    "size": [
+      49.0638,
+      3.714,
+      16.1386
+    ],
+    "sourceTris": 12080,
+    "tris": 12080,
+    "bytes": 220075,
+    "derivedHash": "23ae13095e387f65ee100aeba7d80f9946b1e80f1ec64228d46e8bd59e5d5f44",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-aspi",
+        "tris": 1552,
+        "bytes": 23055,
+        "sha": "7e54d39c47c7d4cacfd66d4f02f5265d89257fbd3d95cbb3eba15344824203d2"
+      },
+      "2": {
+        "key": "old-aspi-l2",
+        "tris": 618,
+        "bytes": 12210,
+        "sha": "e2dbe4d585e80b5b616fa50db727ff59300ae85a4ee179ba95f34ce76c43b7d1"
+      }
+    },
+    "id": "old-aspi",
+    "title": "一叶兰盆栽",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 4,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/keepsakes.js"
+    ],
+    "sha": "0f8543818682e2da757396ceac832d75598456704b8073ed48e3ccdbfcc5b3f1",
+    "size": [
+      0.8445,
+      1.4388,
+      0.8808
+    ],
+    "sourceTris": 1552,
+    "tris": 1552,
+    "bytes": 23055,
+    "derivedHash": "7e54d39c47c7d4cacfd66d4f02f5265d89257fbd3d95cbb3eba15344824203d2",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-balcony",
+        "tris": 600,
+        "bytes": 13802,
+        "sha": "a9a7b852484b9534debc4b4b79b806425f76810983b38dfa87ce8dd242ebce53"
+      }
+    },
+    "id": "old-balcony",
+    "title": "挑出式阳台",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/details/finishes.js"
+    ],
+    "sha": "f5bf5e6334e33f5102a55d762ad0d297297e90b67d0160ef148774e31a192ac9",
+    "size": [
+      2.832,
+      1.4255,
+      1.1011
+    ],
+    "sourceTris": 600,
+    "tris": 600,
+    "bytes": 13802,
+    "derivedHash": "a9a7b852484b9534debc4b4b79b806425f76810983b38dfa87ce8dd242ebce53",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-bay",
+        "tris": 396,
+        "bytes": 10948,
+        "sha": "cb1848afa9c4f2f2f0822b68743e6556aabb72018ec5de420b6aaa45c1529924"
+      }
+    },
+    "id": "old-bay",
+    "title": "窗间墙开间",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/details/finishes.js"
+    ],
+    "sha": "9ab47924db7b9bb115a4e447ab12b60f5d4ce29a99faa4e4999ebb6215721365",
+    "size": [
+      2.498,
+      2.0134,
+      0.5725
+    ],
+    "sourceTris": 396,
+    "tris": 396,
+    "bytes": 10948,
+    "derivedHash": "cb1848afa9c4f2f2f0822b68743e6556aabb72018ec5de420b6aaa45c1529924",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-books",
+        "tris": 194,
+        "bytes": 6522,
+        "sha": "17f7fe77bfc8949a0e5ddc39c751c5d18bb96a8e82431eddeb4ad255c8ab937d"
+      }
+    },
+    "id": "old-books",
+    "title": "阅览室书柜",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 7,
+    "textures": [
+      "761017691c2f989a.webp",
+      "1107fdedae3b4c5f.webp",
+      "24c62b5d5a5a900b.webp",
+      "cfecfcdf4c3a9891.webp",
+      "c0ae96c1ec63b96c.png"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/furniture.js"
+    ],
+    "sha": "6de0b4bc91644fcdd735dc0262a7d77a5611cdb0f9d855a8e3b3cc3bb40f50f2",
+    "size": [
+      2.358,
+      2.353,
+      0.57
+    ],
+    "sourceTris": 194,
+    "tris": 194,
+    "bytes": 6522,
+    "derivedHash": "17f7fe77bfc8949a0e5ddc39c751c5d18bb96a8e82431eddeb4ad255c8ab937d",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-booth",
+        "tris": 8764,
+        "bytes": 134246,
+        "sha": "7fb967238f438d994a4e34734d51c94b135ebd3a7d806fb28f3bedd6423e9fde"
+      }
+    },
+    "id": "old-booth",
+    "title": "校边小吃摊车",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 5,
+    "textures": [
+      "e8ea27e98cda313a.png",
+      "3128e96de29d8ecb.png"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/street/snack-stalls.js"
+    ],
+    "sha": "eb6b8ab2cff2713c028e07fa99bbf2c29207c1efcfeb378455e301ee6cc0c56f",
+    "size": [
+      2.128,
+      2.2541,
+      2.421
+    ],
+    "sourceTris": 8764,
+    "tris": 8764,
+    "bytes": 134246,
+    "derivedHash": "7fb967238f438d994a4e34734d51c94b135ebd3a7d806fb28f3bedd6423e9fde",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-carriage",
+        "tris": 1024,
+        "bytes": 21012,
+        "sha": "119101a5ae36dd94189db6ac26872c4fc3422efdad411654516dfca999ad1bde"
+      }
+    },
+    "id": "old-carriage",
+    "title": "绿皮客车厢",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 8,
+    "textures": [
+      "575eb270372f66ee.webp",
+      "b2e643e4826c3582.png"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/street/town.js"
+    ],
+    "sha": "6ff97f0f220d21acfb07cdfce88137d05ff50b4ef3f923c6a4c48e6f77d4aed3",
+    "size": [
+      24.18,
+      4.2775,
+      3.4835
+    ],
+    "sourceTris": 1024,
+    "tris": 1024,
+    "bytes": 21012,
+    "derivedHash": "119101a5ae36dd94189db6ac26872c4fc3422efdad411654516dfca999ad1bde",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-citybike",
+        "tris": 4028,
+        "bytes": 47672,
+        "sha": "876f04e5a0dcbba07cb3a1142191b590259b29ab8ae9bc2bb6a783af9fce1944"
+      },
+      "2": {
+        "key": "old-citybike-l2",
+        "tris": 765,
+        "bytes": 13388,
+        "sha": "a7abd21b72e9f046957a644d0351e2428f3a5a8c4139ba87f3a2fd0f4be9a039"
+      }
+    },
+    "id": "old-citybike",
+    "title": "带筐通勤自行车",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/cycle-shed.js"
+    ],
+    "sha": "b4877e9c9ff482acb3b15df1412addcfae6e3b854c2560514f1712347c31d0c4",
+    "size": [
+      0.5898,
+      1.0726,
+      1.8177
+    ],
+    "sourceTris": 4028,
+    "tris": 4028,
+    "bytes": 47672,
+    "derivedHash": "876f04e5a0dcbba07cb3a1142191b590259b29ab8ae9bc2bb6a783af9fce1944",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-classwing",
+        "tris": 2066,
+        "bytes": 43029,
+        "sha": "8b61a45badbf2d252aecd47021eee9a87c2b69d59dcdb8109ec2d374372b797c"
+      }
+    },
+    "id": "old-classwing",
+    "title": "二中教学楼侧翼",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 7,
+    "textures": [
+      "575eb270372f66ee.webp",
+      "b3dd6e2a2ab78e62.webp",
+      "99a99a49d8173517.webp"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/second-school.js"
+    ],
+    "sha": "fa35a0a749002b31c3ffe90defc16f9b91a65350d98a9e066469dba9cf9f6a3e",
+    "size": [
+      50.52,
+      11.1375,
+      23.655
+    ],
+    "sourceTris": 2066,
+    "tris": 2066,
+    "bytes": 43029,
+    "derivedHash": "8b61a45badbf2d252aecd47021eee9a87c2b69d59dcdb8109ec2d374372b797c",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-dining",
+        "tris": 6568,
+        "bytes": 119127,
+        "sha": "e748c07fe1718d7835feb8ef9b073d06d9b76db6ceb34aeb3ac85b9798ce9bfe"
+      }
+    },
+    "id": "old-dining",
+    "title": "北门食堂 · 建筑与内装",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 12,
+    "textures": [
+      "575eb270372f66ee.webp",
+      "b628f394c598f28f.webp",
+      "17feb284b90814ec.webp",
+      "3949bef15e92adab.webp"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/north-halls.js",
+      "world/campus/canteen.js"
+    ],
+    "sha": "3cf94eecd80559b40da472e0f29f593da548afa807077b44f8eda2bbd8018296",
+    "size": [
+      21.57,
+      14.7343,
+      18.2918
+    ],
+    "sourceTris": 17426,
+    "tris": 6568,
+    "bytes": 119127,
+    "derivedHash": "e748c07fe1718d7835feb8ef9b073d06d9b76db6ceb34aeb3ac85b9798ce9bfe",
+    "change": "仅副本按原尺度移设礼堂、南门和两组档口，桌椅等独立实例化，双门通厅另见 kit-dining-room"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-dining-return",
+        "tris": 156,
+        "bytes": 3451,
+        "sha": "572c88539ab415e8303992b32faf1277473bf7f91617dd5745497408d6f83186"
+      }
+    },
+    "id": "old-dining-return",
+    "title": "餐具回收台",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/canteen.js"
+    ],
+    "sha": "f0442a6c64bba9a59f7c30d676406e0f53ea54cb7afc83c5ed333524ecc5afa9",
+    "size": [
+      0.955,
+      1.245,
+      2.04
+    ],
+    "sourceTris": 156,
+    "tris": 156,
+    "bytes": 3451,
+    "derivedHash": "572c88539ab415e8303992b32faf1277473bf7f91617dd5745497408d6f83186",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-dining-table",
+        "tris": 228,
+        "bytes": 5078,
+        "sha": "3fe04e0524bb11f146d81218b1f80c581413c38145a5adcbe763e672ba421b01"
+      }
+    },
+    "id": "old-dining-table",
+    "title": "四人连座食堂餐桌",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/canteen.js"
+    ],
+    "sha": "9b9cec56235304fbb2350707ae26aa4a8edf0c8e52b7e55651bb1e7a31692684",
+    "size": [
+      1.827,
+      0.773,
+      1.686
+    ],
+    "sourceTris": 228,
+    "tris": 228,
+    "bytes": 5078,
+    "derivedHash": "3fe04e0524bb11f146d81218b1f80c581413c38145a5adcbe763e672ba421b01",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-ferry",
+        "tris": 4160,
+        "bytes": 52579,
+        "sha": "a1ad1f8405078b12eb40b8f6270a7a64e2009910068227408072808eefdfe24b"
+      },
+      "2": {
+        "key": "old-ferry-l2",
+        "tris": 2033,
+        "bytes": 35496,
+        "sha": "147d4387db130360a4db85fa46b87210efcb160359d0100881f93e10ebe808a8"
+      }
+    },
+    "id": "old-ferry",
+    "title": "带篷客渡船",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 5,
+    "textures": [
+      "f5906ca774d0bbe4.webp"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/street/town.js"
+    ],
+    "sha": "56bfabee9767cbd324b15cbb95c531a93685107bc62e120610eb983f553520c3",
+    "size": [
+      7.16,
+      2.6118,
+      2.466
+    ],
+    "sourceTris": 4160,
+    "tris": 4160,
+    "bytes": 52579,
+    "derivedHash": "a1ad1f8405078b12eb40b8f6270a7a64e2009910068227408072808eefdfe24b",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-footbridge",
+        "tris": 912,
+        "bytes": 21052,
+        "sha": "b9a2dc76ae9b1f8e511caa35ce6a6fc736c076da07414ed677dfa59027825b77"
+      }
+    },
+    "id": "old-footbridge",
+    "title": "跨线天桥",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/street/huayuan.js"
+    ],
+    "sha": "a72608d610e04a141736142f5da7349b809a263aa3dedd2a37dd4018aaf487c4",
+    "size": [
+      3.84,
+      9.785,
+      16.94
+    ],
+    "sourceTris": 912,
+    "tris": 912,
+    "bytes": 21052,
+    "derivedHash": "b9a2dc76ae9b1f8e511caa35ce6a6fc736c076da07414ed677dfa59027825b77",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-goal",
+        "tris": 3594,
+        "bytes": 76172,
+        "sha": "502c4bab58c874e25518c8c293faa6e160f6e2a4eb0c89ee8c0bda3f77cd69c4"
+      },
+      "2": {
+        "key": "old-goal-l2",
+        "tris": 1956,
+        "bytes": 56164,
+        "sha": "a82cbb23865389fe4df4909c0928b77d1e6f35a9e4934d20abf21d911e1ce977"
+      }
+    },
+    "id": "old-goal",
+    "title": "校园篮球架与篮网",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 9,
+    "textures": [
+      "998a8d722c1a50ef.webp"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/school.js",
+      "gameplay/sports/basketball-art.js",
+      "gameplay/sports/basketball-art.js"
+    ],
+    "sha": "66c9b811a30bdb411d0799a36980ad4f27a7c37bd1dae271cf7bab5c265b6c1f",
+    "size": [
+      1.963,
+      4.06,
+      3.884
+    ],
+    "sourceTris": 3594,
+    "tris": 3594,
+    "bytes": 76172,
+    "derivedHash": "502c4bab58c874e25518c8c293faa6e160f6e2a4eb0c89ee8c0bda3f77cd69c4",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-grandstand",
+        "tris": 7740,
+        "bytes": 143787,
+        "sha": "0f0f1bd1024f576e77f30e490e991afc7e36f18b30cad6447b78e7e0c164ef7a"
+      }
+    },
+    "id": "old-grandstand",
+    "title": "田径场看台",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/north-yard.js"
+    ],
+    "sha": "ff9826680715d569a6ae02c048297a735a8ac49b465a5619040e9e348bb3b85b",
+    "size": [
+      6.715,
+      11.675,
+      77.12
+    ],
+    "sourceTris": 7740,
+    "tris": 7740,
+    "bytes": 143787,
+    "derivedHash": "0f0f1bd1024f576e77f30e490e991afc7e36f18b30cad6447b78e7e0c164ef7a",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-hood",
+        "tris": 1484,
+        "bytes": 30007,
+        "sha": "c9b1b1e3780f83f8c5efdb565a225db16624e014a07d1540af4abceeb0401411"
+      }
+    },
+    "id": "old-hood",
+    "title": "沿街挑篷",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/details/finishes.js"
+    ],
+    "sha": "36a9ea86fe7ae579f7b1d30792e7361d8098c24c74ef4b4c92086d5a5aea6047",
+    "size": [
+      3.04,
+      0.7693,
+      0.9971
+    ],
+    "sourceTris": 1484,
+    "tris": 1484,
+    "bytes": 30007,
+    "derivedHash": "c9b1b1e3780f83f8c5efdb565a225db16624e014a07d1540af4abceeb0401411",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-lights",
+        "tris": 636,
+        "bytes": 11872,
+        "sha": "6b7834acf52393b0646eccc358b63a7f909213d971f101571107adeb3d82b81f"
+      },
+      "2": {
+        "key": "old-lights-l2",
+        "tris": 434,
+        "bytes": 9794,
+        "sha": "43526b4ecf35a9bae0fe97098b223af03f046afcc763db62d14e1d1b57376d0b"
+      }
+    },
+    "id": "old-lights",
+    "title": "多头球场灯柱",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 3,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/school.js"
+    ],
+    "sha": "91e21d047acf884a71ba2d5ed9925ebf7d6375f5e2c45a01808f43c5df87d08c",
+    "size": [
+      2.36,
+      10.16,
+      2.36
+    ],
+    "sourceTris": 636,
+    "tris": 636,
+    "bytes": 11872,
+    "derivedHash": "6b7834acf52393b0646eccc358b63a7f909213d971f101571107adeb3d82b81f",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-mop",
+        "tris": 512,
+        "bytes": 10808,
+        "sha": "d68f5b9b25a3ace60d880419668f0087abb3608892fbb3ebf4138ae716e8c7e5"
+      }
+    },
+    "id": "old-mop",
+    "title": "布条拖把",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 3,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/classroom-shell.js"
+    ],
+    "sha": "c0dd90b71c69139c1de308a671cd8a77c9689cfd1dbeddf04065784eaa512fa8",
+    "size": [
+      0.2489,
+      1.4197,
+      0.1479
+    ],
+    "sourceTris": 512,
+    "tris": 512,
+    "bytes": 10808,
+    "derivedHash": "d68f5b9b25a3ace60d880419668f0087abb3608892fbb3ebf4138ae716e8c7e5",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-pavilion",
+        "tris": 43842,
+        "bytes": 898190,
+        "sha": "df7236dc9934aeccc4ff1811ec9c4f3ea2c71e9ff7fd3b2cf306464eb0e96906"
+      }
+    },
+    "id": "old-pavilion",
+    "title": "听雨亭 · 台阶与平台",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 4,
+    "textures": [
+      "4067cad15ba079db.webp",
+      "a8d87038fe718b08.webp",
+      "af59972f727cd89d.png"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/nature/river-pavilion.js"
+    ],
+    "sha": "1b713437d8f7e90f574081ceecdedf19cb50eb7e031878cc5be7642e024ac62e",
+    "size": [
+      8.4417,
+      7.387,
+      12.2165
+    ],
+    "sourceTris": 43842,
+    "tris": 43842,
+    "bytes": 898190,
+    "derivedHash": "df7236dc9934aeccc4ff1811ec9c4f3ea2c71e9ff7fd3b2cf306464eb0e96906",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-pine-tree",
+        "tris": 488,
+        "bytes": 11821,
+        "sha": "aedab4c8c621813d8b25cc0e03eafc218fb488081808808c851943bbc8faeb76"
+      },
+      "2": {
+        "key": "old-pine-tree-l2",
+        "tris": 148,
+        "bytes": 6007,
+        "sha": "f52033a9e484e3ded3ce8749f9de41db61b04e1c8b2223dd7d8c6276f1404fad"
+      }
+    },
+    "id": "old-pine-tree",
+    "title": "河岸成龄松树",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [
+      "eeef10eeb2793bc8.webp",
+      "b447278901ba2842.webp",
+      "be935db5fad60dec.ktx2",
+      "3bcfe6cb22e81155.ktx2"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/nature/canopy.js"
+    ],
+    "sha": "d29f5b52a99671d9b4c9614a3a74d41db9a29f3f1af4a5ae76649742d9ba10f5",
+    "size": [
+      4.8931,
+      8.9683,
+      4.7323
+    ],
+    "sourceTris": 488,
+    "tris": 488,
+    "bytes": 11821,
+    "derivedHash": "aedab4c8c621813d8b25cc0e03eafc218fb488081808808c851943bbc8faeb76",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-ping",
+        "tris": 1096,
+        "bytes": 20012,
+        "sha": "52c59cc64aa330b1b40d4c268d1eab7b7e46f5461e62f7e938b0fb1a932bd109"
+      }
+    },
+    "id": "old-ping",
+    "title": "室外乒乓球台",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 8,
+    "textures": [
+      "eb4d2bb5da9a0b07.webp",
+      "8fc371f6f2129ad3.png",
+      "f6aa32705157571c.png"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "gameplay/sports/pingpong.js"
+    ],
+    "sha": "d81271c29d9602a3c9203cb3653557f5088928b1545178c98edc1506fe67616c",
+    "size": [
+      1.813,
+      0.929,
+      2.74
+    ],
+    "sourceTris": 1096,
+    "tris": 1096,
+    "bytes": 20012,
+    "derivedHash": "52c59cc64aa330b1b40d4c268d1eab7b7e46f5461e62f7e938b0fb1a932bd109",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-platform",
+        "tris": 780,
+        "bytes": 17205,
+        "sha": "02f15b3316ba2a6be7bd7b898b73f01c1755c72df6562aaf5cfe7cde093c928c"
+      }
+    },
+    "id": "old-platform",
+    "title": "月台柱廊棚",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 4,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/street/town.js"
+    ],
+    "sha": "d5ecef67479bb09cdeb10d09851085608e24d40ca83607db46a7a1bda7b5d0ef",
+    "size": [
+      57.885,
+      4.62,
+      7.2
+    ],
+    "sourceTris": 780,
+    "tris": 780,
+    "bytes": 17205,
+    "derivedHash": "02f15b3316ba2a6be7bd7b898b73f01c1755c72df6562aaf5cfe7cde093c928c",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-promenade",
+        "tris": 398,
+        "bytes": 6355,
+        "sha": "c170d24f4f2e379846739f72204bd5dd999dcd9c0aabecb712d718430381aa19"
+      },
+      "2": {
+        "key": "old-promenade-l2",
+        "tris": 176,
+        "bytes": 3323,
+        "sha": "103063269ccab5a7891382441e98e8172ff5e87e5fdad22d474e2677ab23ccff"
+      }
+    },
+    "id": "old-promenade",
+    "title": "庭院三头球灯",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/terrace-garden.js"
+    ],
+    "sha": "ff3d264d9f67d818ca0579dbbb6f6fe82f206ab80514deba4083eae79af4a90a",
+    "size": [
+      1.0309,
+      3.201,
+      0.2974
+    ],
+    "sourceTris": 398,
+    "tris": 398,
+    "bytes": 6355,
+    "derivedHash": "c170d24f4f2e379846739f72204bd5dd999dcd9c0aabecb712d718430381aa19",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-scooter",
+        "tris": 2470,
+        "bytes": 57877,
+        "sha": "03b9627e3af86d007615d5c4d8840588b24143c326c1b051ac419020d70fdc55"
+      },
+      "2": {
+        "key": "old-scooter-l2",
+        "tris": 1427,
+        "bytes": 47475,
+        "sha": "c8d5fdd15a5c2930025158a4b38d18e33e0da7c146d89f6cf39ad3b754c166c1"
+      }
+    },
+    "id": "old-scooter",
+    "title": "载货电动车",
+    "era": "2016 · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/street/period-street.js"
+    ],
+    "sha": "46bf7f8fb29ed93e363dee1c7ee7c14a4794678082eea40955ae71092204304c",
+    "size": [
+      0.6581,
+      1.1685,
+      1.5275
+    ],
+    "sourceTris": 2470,
+    "tris": 2470,
+    "bytes": 57877,
+    "derivedHash": "03b9627e3af86d007615d5c4d8840588b24143c326c1b051ac419020d70fdc55",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-second",
+        "tris": 10294,
+        "bytes": 192723,
+        "sha": "c36c00105a7bd6c770be499aed2699803684065e660c1aef23887d2416bdf8cd"
+      }
+    },
+    "id": "old-second",
+    "title": "孝昌二中校门",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 9,
+    "textures": [
+      "e2fe03351724d44f.webp",
+      "1293c15d01cdb511.webp",
+      "575eb270372f66ee.webp",
+      "f3977087023009a0.png",
+      "ce3fb7dab1f90d23.webp"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/campus/second-gate.js",
+      "world/campus/gate-details.js"
+    ],
+    "sha": "a719c515f53765d9a2f1c168b026ce4a593172ee728c9f254c7f13cc8cf8cd32",
+    "size": [
+      58.002,
+      16.38,
+      13.75
+    ],
+    "sourceTris": 10294,
+    "tris": 10294,
+    "bytes": 192723,
+    "derivedHash": "c36c00105a7bd6c770be499aed2699803684065e660c1aef23887d2416bdf8cd",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-shade-tree",
+        "tris": 1094,
+        "bytes": 28014,
+        "sha": "b21cfb077df831a65ac46128ea9b430003279b9ef7405dc821a7086bfe3eade3"
+      },
+      "2": {
+        "key": "old-shade-tree-l2",
+        "tris": 301,
+        "bytes": 12040,
+        "sha": "4301464d141d8f6a6489a78fc7dadd2f171665224e2366c0324b14bb5fceeb9e"
+      }
+    },
+    "id": "old-shade-tree",
+    "title": "校园阔叶行道树",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [
+      "eeef10eeb2793bc8.webp",
+      "b447278901ba2842.webp",
+      "be935db5fad60dec.ktx2",
+      "3bcfe6cb22e81155.ktx2"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/nature/canopy.js"
+    ],
+    "sha": "06465bf2013c1351f7718baedecbfcdacb933dc799b45ac157d0af06cae6a0fc",
+    "size": [
+      8.4128,
+      9.2184,
+      8.5781
+    ],
+    "sourceTris": 1094,
+    "tris": 1094,
+    "bytes": 28014,
+    "derivedHash": "b21cfb077df831a65ac46128ea9b430003279b9ef7405dc821a7086bfe3eade3",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-station",
+        "tris": 2622,
+        "bytes": 55844,
+        "sha": "9b10b97b5c87793103a951aa9a7f26bfe151b2360d5edef3c1d6384b9580a4eb"
+      }
+    },
+    "id": "old-station",
+    "title": "花园站站房",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 14,
+    "textures": [
+      "ac1795bf036fafb6.webp",
+      "5d8d82d01c49760f.webp",
+      "e6ebf3b17798d7b3.webp",
+      "575eb270372f66ee.webp",
+      "c6c8c007c6c8096c.webp",
+      "940fb282080479ee.webp",
+      "369ed6e0aaa52958.webp"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/street/huayuan.js",
+      "world/street/town.js"
+    ],
+    "sha": "13ef8c8c65501f94761e6996aa2562241ce9f6860796c1db7399ee11bb335bad",
+    "size": [
+      31.8,
+      8.38,
+      20.4228
+    ],
+    "sourceTris": 2622,
+    "tris": 2622,
+    "bytes": 55844,
+    "derivedHash": "9b10b97b5c87793103a951aa9a7f26bfe151b2360d5edef3c1d6384b9580a4eb",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-station-sign",
+        "tris": 38,
+        "bytes": 1371,
+        "sha": "7c7a0b9e8ae4ff7b2bddd741d56dcb318ef0bbbdc5e973ed94da252c8f4f0295"
+      }
+    },
+    "id": "old-station-sign",
+    "title": "花园站站牌",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [
+      "de07910239f1fe69.png"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/street/town.js"
+    ],
+    "sha": "3e4ebae200ae5a4ddfca479fd70b4676988c45ab9c688169312f8b52bbf5b122",
+    "size": [
+      4.66,
+      3.305,
+      0.1235
+    ],
+    "sourceTris": 38,
+    "tris": 38,
+    "bytes": 1371,
+    "derivedHash": "7c7a0b9e8ae4ff7b2bddd741d56dcb318ef0bbbdc5e973ed94da252c8f4f0295",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-stone-lamp",
+        "tris": 780,
+        "bytes": 13698,
+        "sha": "0d022183d1ac80ba12aaf0919c541accba437632b48db087320cd1a699fc69b6"
+      }
+    },
+    "id": "old-stone-lamp",
+    "title": "听雨亭山径石灯",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/nature/river-summit.js"
+    ],
+    "sha": "05626c41d5f2f03049fe23c93be88d1e68d189de074ad23bcf77c66909b12d3d",
+    "size": [
+      0.7688,
+      2.248,
+      0.7688
+    ],
+    "sourceTris": 780,
+    "tris": 780,
+    "bytes": 13698,
+    "derivedHash": "0d022183d1ac80ba12aaf0919c541accba437632b48db087320cd1a699fc69b6",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "old-studio-print",
+        "tris": 924,
+        "bytes": 20248,
+        "sha": "128c051a343d2c80ef535b3107488ba7925c4a8dceaea9090d9b08f5f4b9102f"
+      }
+    },
+    "id": "old-studio-print",
+    "title": "校外照相复印店",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 8,
+    "textures": [
+      "ee228672ed9de1b3.webp",
+      "177c2011b302dcea.webp",
+      "1ae3d3b11fbbd143.png"
+    ],
+    "license": "原工程内部复用 · 对外分发需复核",
+    "sources": [
+      "world/street/school-corner.js"
+    ],
+    "sha": "a96aee7351c22c6a878f6d86078e4dda5024dbf64794456c2a767c95538b8606",
+    "size": [
+      6.735,
+      3.611,
+      5.43
+    ],
+    "sourceTris": 924,
+    "tris": 924,
+    "bytes": 20248,
+    "derivedHash": "128c051a343d2c80ef535b3107488ba7925c4a8dceaea9090d9b08f5f4b9102f",
+    "change": "LOD0，V2 米制量化"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "ph-exterior-aircon-unit",
+        "tris": 9493,
+        "bytes": 99633,
+        "sha": "d7a12cf11899ff988cfcaa64e836a16567256ec38ecdf734fde96c5739edf01b"
+      },
+      "1": {
+        "key": "ph-exterior-aircon-unit-l1",
+        "tris": 4964,
+        "bytes": 59151,
+        "sha": "042f50b61d353a43c9b893ec2a82db0f66d2f6744fab812d221de7a5a30d5fa5"
+      },
+      "2": {
+        "key": "ph-exterior-aircon-unit-l2",
+        "tris": 1831,
+        "bytes": 27948,
+        "sha": "6ac8049c88d84f4912ad9f9d807a5483d5c39ecb2a35305147bf4208e7a08138"
+      }
+    },
+    "id": "ph-exterior-aircon-unit",
+    "title": "空调外机",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [
+      "bb0578f13a1c6898.webp",
+      "6e8838e12c84c894.webp",
+      "edeba828498cae39.webp",
+      "8a25ec1da5e3fc25.webp",
+      "5790969090f763ec.webp",
+      "72fb7ca576162152.webp"
+    ],
+    "license": "CC0-1.0",
+    "sources": [
+      "Monsta3D",
+      "https://polyhaven.com/a/exterior_aircon_unit"
+    ],
+    "sha": "a47ce58fbb8674333913c28e2ffb0ebb38ea6e70ee86ac27cc3fc18c7917f3de",
+    "size": [
+      0.8,
+      0.9279,
+      0.3742
+    ],
+    "sourceTris": 9493,
+    "tris": 9493,
+    "bytes": 99633,
+    "derivedHash": "d7a12cf11899ff988cfcaa64e836a16567256ec38ecdf734fde96c5739edf01b",
+    "change": "LOD0 保留原三角面和 UV，1024 像素贴图转 WebP，设备使用外壳局部中心或底端"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "ph-rollershutter-door",
+        "tris": 552,
+        "bytes": 7609,
+        "sha": "9838f87a59137f275c4452f49a3c7d250ba6db3094aae16ce3e5881cfd8599c3"
+      },
+      "1": {
+        "key": "ph-rollershutter-door-l1",
+        "tris": 286,
+        "bytes": 4942,
+        "sha": "b1c8c79f7b7755868217d8f14978e8cf993a0c47dd2b501568ade25cba8e2674"
+      },
+      "2": {
+        "key": "ph-rollershutter-door-l2",
+        "tris": 174,
+        "bytes": 3498,
+        "sha": "b74cb8424c7b73e8dd2fd6a4d68d5bb1bd1d8af08aa50a13ea9626c964f479b3"
+      }
+    },
+    "id": "ph-rollershutter-door",
+    "title": "店面卷帘门",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 1,
+    "textures": [
+      "1ec6d1b4d11bcbd7.webp",
+      "18eae326e98b4470.webp",
+      "d09b2f780ebb2f88.webp"
+    ],
+    "license": "CC0-1.0",
+    "sources": [
+      "MP",
+      "https://polyhaven.com/a/rollershutter_door"
+    ],
+    "sha": "f46f04e1d804d0c4181f5ff4fa7732b36d056625b894c7ac497606392e70b459",
+    "size": [
+      1.08,
+      2.4,
+      0.3001
+    ],
+    "sourceTris": 552,
+    "tris": 552,
+    "bytes": 7609,
+    "derivedHash": "9838f87a59137f275c4452f49a3c7d250ba6db3094aae16ce3e5881cfd8599c3",
+    "change": "LOD0 保留原三角面和 UV，1024 像素贴图转 WebP，设备使用外壳局部中心或底端"
+  },
+  {
+    "levels": {
+      "0": {
+        "key": "ph-water-manhole-cover",
+        "tris": 6301,
+        "bytes": 67994,
+        "sha": "d75759c14c633be700af62e3797e0ad94cd09e343925b135ef87afc114c540e3"
+      },
+      "1": {
+        "key": "ph-water-manhole-cover-l1",
+        "tris": 3275,
+        "bytes": 46845,
+        "sha": "a429bb5fe1f2ec97d75045bd707b297033ec415a9c928348ae259b7cb993db93"
+      },
+      "2": {
+        "key": "ph-water-manhole-cover-l2",
+        "tris": 1195,
+        "bytes": 23830,
+        "sha": "54259966108a32adfdcc505426a3977fbcd69f0ac29891171456e9f87596cd43"
+      }
+    },
+    "id": "ph-water-manhole-cover",
+    "title": "供水井盖",
+    "era": "both · 核对布置，年代适用性待审",
+    "primitives": 2,
+    "textures": [
+      "edcc76200b3d525d.webp",
+      "2e0795c96ecaa044.webp",
+      "851770859cd14bbe.webp"
+    ],
+    "license": "CC0-1.0",
+    "sources": [
+      "Raunox",
+      "https://polyhaven.com/a/water_manhole_cover"
+    ],
+    "sha": "5beadad035763e26c9a5f509885def0a766f92f7969741781e16046163e077c5",
+    "size": [
+      0.6908,
+      0.0676,
+      0.6908
+    ],
+    "sourceTris": 6301,
+    "tris": 6301,
+    "bytes": 67994,
+    "derivedHash": "d75759c14c633be700af62e3797e0ad94cd09e343925b135ef87afc114c540e3",
+    "change": "LOD0 保留原三角面和 UV，1024 像素贴图转 WebP，设备使用外壳局部中心或底端"
+  }
+]

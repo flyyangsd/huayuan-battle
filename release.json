@@ -1,1 +1,1 @@
-{"map":"花园镇-第三阶段B2-一中品质复核版.zip","sha256":"f9f37978ad53b68bcac4a24600088f491034bc1815f2f0337e11a4c8f50e4417","version":"3.1.0","endpoint":"wss://123.56.52.200/ws","modes":["dom","hot","tdm","br","free"],"courts":["hall","campus"]}
+{"map":"花园镇-第三阶段B2-一中品质复核版.zip","sha256":"f9f37978ad53b68bcac4a24600088f491034bc1815f2f0337e11a4c8f50e4417","version":"4.3.0","endpoint":"wss://123.56.52.200/ws","modes":["hot","br"],"courts":["hall","campus"],"onlineVersion":"3.1.0","onlineEntry":"./online.html"}

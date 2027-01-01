@@ -35,3 +35,35 @@ V3 的四种县城铺装由项目[生成器](tools/make-paving.py)制成。[Brus
 
 - 直接使用 V1 的 Poly Haven 资产 [空调外机](https://polyhaven.com/a/exterior_aircon_unit)（Monsta3D）、[店面卷帘门](https://polyhaven.com/a/rollershutter_door)（MP）、[供水井盖](https://polyhaven.com/a/water_manhole_cover)（Raunox）。三者均为 [CC0 1.0](https://polyhaven.com/license)。运行副本使用原网格、LOD 索引与按槽转换的 WebP，原件留在库内。
 - 自行车、棚、汽水车、挑篷、凸窗、阳台和电动车沿用《放学后》的项目资产。摩托、骑手、热食摊、店面、门牌图集和杆上台架由本工程生成。沿街布置是风貌示意。视频仅用来观察现状，未打包影像、音轨、商标图形、实景照片或个人建议。
+
+
+
+## 雾线行动 V4.1 拟音与环境录音
+
+下列音效均取自 OpenGameArt 作者标记为 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 的素材。仅保留裁切后的声音片段，离线滤波、单声道重采样、压扩编码。播放前由本地 Worker 与项目自制程序效果分层混合。每种装备是原创游戏音色，录音来源与游戏装备型号没有一一对应关系。教学楼及运动场使用玩具扳机、弹簧和程序气动音色。
+
+| 作者 | 原作 | 用途 |
+|---|---|---|
+| Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney | [The Free Firearm Sound Library](https://opengameart.org/content/the-free-firearm-sound-library) | 大逃杀模式实录起音，选用 A_42P、B_24P、C_28P、D_32P、G_31P、M_21P、W_29P 片段 |
+| rubberduck | [25 CC0 Bang / Firework SFX](https://opengameart.org/content/25-cc0-bang-firework-sfx) | 烟花瞬态、远处回声及环境雷声 |
+| JumboSizedFish | [Toy Double Barrel Shotgun Sounds](https://opengameart.org/content/toy-double-barrel-shotgun-sounds) | 左右玩具扳机 |
+| LFA | [Equipment Clicks III](https://opengameart.org/content/equipment-clicks-iii) | 机械与弹簧短响 |
+| SpringySpringo | [Gun Reload Sounds](https://opengameart.org/content/gun-reload-sounds) | 玩具机械、切换与装填动作 |
+| Brian MacIntosh (BMacZero) | [Gun Reload Sound Effects](https://opengameart.org/content/gun-reload-sound-effects) | 弹匣触点、金属拟音 |
+| OwlishMedia | [202 More Sound Effects](https://opengameart.org/content/202-more-sound-effects) | 布料、硬币拟音 |
+| TinyWorlds | [Different Steps on Wood, Stone, Leaves, Gravel and Mud](https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud) | 材质脚步及落地 |
+| Ylmir | [Rain (Loopable)](https://opengameart.org/content/rain-loopable) | 窗边雨声 |
+| Bashar3A / [Bashar from Skirmish.io](https://skirmish.io/bashar) | [Mild Wind Background Noise](https://opengameart.org/content/mild-wind-background-noise) | 环境风声 |
+
+## 雾线行动 V4.2 场景破坏与环境交互
+
+本次增加下列四组公开音效。各素材页标记为 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。使用者可从原页面查阅创作者和许可。项目选取了其中的短片段，裁切、滤波、单声道重采样和压扩后分层，运行时根据动作阶段、位置与事件种子组合播放。除作者注明的内容之外，无法独立验证各项效果的录制方法。
+
+| 作者 | 原作 | 用途 |
+|---|---|---|
+| rubberduck | [75 CC0 breaking, falling, hit SFX](https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx) | 玻璃撞击、开裂和落地，木材断裂、石块、金属掉落 |
+| rubberduck | [100 CC0 metal and wood SFX](https://opengameart.org/content/100-cc0-metal-and-wood-sfx) | 门轴、闭合、木板、桌椅、金属容器与标牌 |
+| rubberduck | [40 CC0 water splash slime SFX](https://opengameart.org/content/40-cc0-water-splash-slime-sfx) | 仅选用 splash_06、splash_10、splash_13 三段水花 |
+| Till Behrend，由 TinyWorlds 上传 | [Glass Break](https://opengameart.org/content/glass-break) | 整片玻璃碎裂时的散落层 |
+
+泥土和树叶等细节还复用了前表 TinyWorlds 的已授权脚步素材。项目未从其他游戏提取音频。

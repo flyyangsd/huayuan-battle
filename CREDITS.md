@@ -67,3 +67,34 @@ V3 的四种县城铺装由项目[生成器](tools/make-paving.py)制成。[Brus
 | Till Behrend，由 TinyWorlds 上传 | [Glass Break](https://opengameart.org/content/glass-break) | 整片玻璃碎裂时的散落层 |
 
 泥土和树叶等细节还复用了前表 TinyWorlds 的已授权脚步素材。项目未从其他游戏提取音频。
+
+
+## V5.12 · 花园镇角色工坊
+
+Head meshes, hand meshes, hair, eyes, skin and selected modular garments by Quaternius. Released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+- [Universal Base Characters](https://quaternius.com/packs/universalbasecharacters.html) · [source mirror](https://github.com/drsamonline/GAMEASSETS/tree/aa71fd812e2f236894e50069e7dc566f656c0963/kits/quaternius-universal-base-characters)
+- [Ultimate Modular Characters](https://quaternius.com/packs/ultimatemodularcharacters.html) and [Ultimate Modular Women](https://quaternius.com/packs/ultimatemodularwomen.html) · [GLB mirror](https://github.com/LuanDucate/Ducz.CharacterCreator/tree/fcd215b58eec5c9ed97d0ba5f696d0e7dc085e08/public/models)
+
+Selected, reshaped, re-coloured, re-rigged and packed for the original Huayuan character system. Finger poses were baked onto the existing two wrist sockets. Distant heads use simplified versions of the same shapes with baked vertex colours. Eyewear, the original front and back garment print atlas, outfit graphics, outfit combinations and thumbnails were created for this project.
+
+
+# Public-domain motion sources
+
+[Ultimate Modular Characters](https://quaternius.com/packs/ultimatemodularcharacters.html) by Quaternius (Tomás Laulhé).
+
+[RobotExpressive](https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/RobotExpressive/README.md) by Tomás Laulhé, modified by Don McCurdy.
+
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Robot head spin replaced with a limited human glance. Body-only samples retargeted to the Huayuan actor, re-timed and packed into 16-bit streams.
+
+
+## Vehicles
+
+[Kenney Car Kit 3.1](https://kenney.nl/assets/car-kit), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Models by Kenney. The original [sedan-sports and suv-luxury models](https://github.com/Arslan12216775/kenney_car-kit/tree/153591d606970058a4d0e44aeadf435c2d3f89ed/Models/GLB%20format) were reproportioned, recoloured, converted to compact vertex buffers and fitted with steerable wheels, glass shading and animated lights.
+
+
+### Expedition vehicles
+
+The helicopter, speedboat, flying sword and embroidered cloud in `shared/vehicles/expedition-art.js` are original procedural models. Profiles, vertex colours, parts, wake and trails are defined in that source file. All eight vehicle sound profiles in `battle/game/driving/engine.js` are original procedural audio. No third-party model, texture, recording or game extract was used for these four additional models or these sound profiles. The Kenney licence above applies only to the sports car and SUV models.
+
+For a standalone WebGL check run `node battle/tools/expedition-webgl.mjs` in the demos directory. An optional output path prefix saves two angles per vehicle. For the Web Audio render run `node --test battle/tests/v512-vehicle-audio.test.mjs`.

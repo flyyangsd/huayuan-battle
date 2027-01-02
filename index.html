@@ -6,14 +6,15 @@
 <meta name="referrer" content="no-referrer">
 <link rel="preload" href="./sample-assets/index.json" as="fetch" crossorigin="anonymous">
 <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-j163yH5f.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-hxyBn7BH.css">
+  <script type="module" crossorigin src="./assets/index-C3wKuz6d.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/wardrobe-JGpX-9jq.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BCjjBcML.css">
 </head>
 <body>
 <canvas id="scene"></canvas><dialog id="notes" hidden></dialog>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="mark" viewBox="0 0 48 48"><path fill="currentColor" d="M4 5h40v10l-7 4V12H11v7l-7-4zm0 15 16 10V19l4-4 4 4v11l16-10v9L24 43 4 29z"/></symbol></svg>
 <section id="lobby" hidden>
- <div class="mast"><svg><use href="#mark"/></svg><b>雾线行动</b><i></i><span>花园镇　/　单机游戏</span><div class="right"><button id="armory">武器库</button><button id="closet">角色装备</button><button id="record">个人战绩</button><button id="help">操作指南</button><button id="settings">游戏设置</button><button id="screen" aria-label="切换全屏">⛶</button></div></div>
+ <div class="mast"><svg><use href="#mark"/></svg><b>雾线行动</b><i></i><span>花园镇　/　单机游戏</span><div class="right"><button id="armory">武器库</button><button id="closet">我的形象</button><button id="record">个人战绩</button><button id="help">操作指南</button><button id="settings">游戏设置</button><button id="screen" aria-label="切换全屏">⛶</button></div></div>
  <div id="intro">
  <nav id="modes" aria-label="模式选择"></nav>
  <div class="chapter"><span></span> <b id="sub"></b>　 /　 HUAYUAN </div>
@@ -30,8 +31,9 @@
  <small id="format"></small>
  </div>
  <div class="loc"><em>01</em><div><strong id="district"></strong><small id="coords"></small></div>
+ <button type="button" id="userBadge" hidden title="编辑我的形象"></button>
  <label id="outfitLabel"><span>队服</span><select id="outfit"><option value="0">潮汐</option><option value="1">霜白</option><option value="2">深蓝</option></select></label></div>
- <footer><span>湖北 · 孝昌　 /　 V 5.8　　+　　WEBGL 2</span><button id="looks"></button></footer>
+ <footer><span>湖北 · 孝昌　 /　 V 5.14　　+　　WEBGL 2</span><button id="looks"></button></footer>
  <dialog id="rulesPanel" class="v4Dialog">
  <div class="chapter"><span></span> MATCH RULES</div><h2>自定义对局</h2>
  <p>单机由你出战，可把人机减至零进行训练。</p><div id="rules"></div>
@@ -51,7 +53,8 @@
   <label>帧率上限<select id="fpsCap"><option value="0">跟随屏幕</option><option value="60">60 FPS</option><option value="90">90 FPS</option><option value="120">120 FPS</option><option value="144">144 FPS</option></select></label>
   <label>显示帧率<input type="checkbox" id="showFrames"></label>
   <label>腰射灵敏度<input type="range" min="25" max="225" value="100" id="sensitivity"><output id="sensitivityValue"></output></label>
-  <label>乒乓球接球辅助<select id="batAssist"><option value="light">轻辅助 · 近拍补位</option><option value="off">关闭 · 自由接球</option></select></label>
+  <label>锁台走位<select id="batSteps"><option value="follow">随拍跟步</option><option value="manual">手动走位</option></select></label>
+  <label>乒乓球击球辅助<select id="batAssist"><option value="light">轻辅助 · 宽容出拍</option><option value="off">关闭 · 手动击球</option></select></label>
   <label>鼠标速度<select id="mouseProfile"><option value="steady">精细</option><option value="classic">原版快速</option></select></label>
   <label>主音量<input type="range" min="0" max="100" value="80" id="volume"><output id="volumeValue"></output></label>
   <div class="actions"><button class="gold" id="closeSettings">完成</button><button class="sound glass">声音　开</button></div>
@@ -81,7 +84,7 @@
  <div id="flight"><strong id="stage"></strong><small id="steering"></small></div>
  <div id="touch"><div id="stick"><i></i></div><button data-touch="fire">开火</button><button data-touch="aim">瞄准</button><button data-key="Space">跳</button><button data-key="KeyF">拾取</button><button data-key="KeyR">换弹</button><button data-key="Escape">Ⅱ</button></div>
 </section>
-<div id="free" hidden><b>自由探索</b><span>WASD 移动　拖动转向　Shift 加速　H 隐藏　Esc 返回</span><button id="skychange">切换天气</button><button id="back">返回</button></div>
+<div id="free" hidden><b>自由驾驶</b><span>U 选车　O 搭乘或下车　WASD 移动　N 动作　H 隐藏　Esc 返回</span><button id="skychange">切换天气</button><button id="back">返回</button></div>
 <aside id="pingReplay" hidden></aside>
 <section id="panel" hidden><div><small id="eyebrow"></small><h2 id="caption"></h2><div id="detail"></div><div id="roundSky" class="roomSky" hidden></div><div class="actions"><button class="gold" id="resume"></button><button id="roundSettings" class="glass" hidden>游戏设置</button><button id="leave" class="glass">返回大厅</button></div></div></section>
 <div id="notice" hidden></div><pre id="metrics" hidden></pre>
